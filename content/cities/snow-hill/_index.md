@@ -1,6 +1,6 @@
 ---
 title: Snow Hill
 url: /snow-hill/
-latitude: 38.18
-longitude: -75.388
+latitude: 38.187
+longitude: -75.378
 ---
